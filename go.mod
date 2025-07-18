@@ -60,7 +60,7 @@ require (
 	github.com/swaggo/swag v1.16.3
 	golang.org/x/crypto v0.31.0
 	golang.org/x/mod v0.20.0
-	golang.org/x/oauth2 v0.22.0
+	golang.org/x/oauth2 v0.27.0
 	golang.org/x/sync v0.10.0
 	golang.org/x/term v0.27.0
 	google.golang.org/grpc v1.66.0
